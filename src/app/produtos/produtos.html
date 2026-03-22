@@ -1,0 +1,25 @@
+<div class="page-center">
+  <h2>Lista de Produtos</h2>
+
+  <table>
+    <tr>
+      <th>ID</th>
+      <th>Nome</th>
+    </tr>
+
+    @for (produto of produtos; track produto.id) {
+      <tr>
+        <td>
+          <a [routerLink]="['/produto', produto.id]">
+            {{ produto.id }}
+          </a>
+        </td>
+        <td>
+          <a [routerLink]="['/produto', produto.id]">
+            {{ produto.nome }}
+          </a>
+        </td>
+      </tr>
+    }
+  </table>
+</div>
